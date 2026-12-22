@@ -1,4 +1,4 @@
-# Reese Hudson — Portfolio Website v4.3
+# Reese Hudson — Portfolio Website v4.4
 
 Open `index.html` with VS Code Live Server or a browser. All pages are static and GitHub Pages compatible. No build step, accounts, external dependencies, or JavaScript frameworks are required.
 
@@ -32,3 +32,14 @@ Revisions from the December 21 Website Notes:
 - Repository URLs are based on the prepared project names and the professional GitHub username; they have not been independently live-verified. Review them before public deployment.
 - The other six HTML pages, existing assets, and site JavaScript are unchanged. Styles added for Projects are scoped to the new layout.
 - For GitHub Pages, place the contents of this folder in the repository root, preserving the projects/ and assets/projects/ directories. No build step is required.
+
+## Version 4.4 — Search engine discoverability
+- Unique page descriptions, canonical URLs, Open Graph metadata, and social preview metadata on all 35 pages.
+- WebSite and ProfilePage structured data on the homepage and About page.
+- sitemap.xml lists all 35 canonical HTML pages; robots.txt points to the sitemap and permits crawling.
+- The original body content, styles, JavaScript, images, and PDF documents are unchanged.
+- Google Search Console ownership verification is separate and requires Google's account-specific verification file. Keep any verification file in the live repository when updating.
+- Search engines may also discover publicly linked PDF documents independently of the sitemap. Review resume and reference-letter publication permissions before requesting indexing.
+- On macOS, after extracting this package to Downloads, merge its contents into the existing website repository without replacing the repository or deleting hidden Git metadata:
+  `rsync -a "$HOME/Downloads/portfolio-website-v4-4/" "$HOME/Documents/rahudson865.github.io/"`
+- Review git status and commit/push only after reviewing the changes. Submit sitemap.xml in Search Console once the site has deployed.
