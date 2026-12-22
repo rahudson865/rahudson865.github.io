@@ -1,0 +1,15 @@
+# macOS system files
+.DS_Store
+
+# VS Code local settings
+.vscode/
+
+# Environment variables
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Log files
+*.log
